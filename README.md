@@ -26,7 +26,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Full-Stack Developer and Information Systems student passionate about building practical, scalable, and user-focused software solutions.
+I'm a Full-Stack Developer focused on building efficient applications, improving my engineering skills, and exploring emerging technologies.
 
 - 🔭 Building real-world web applications and digital products.
 - 🌱 Exploring AI/ML, system design, and software engineering.
@@ -111,19 +111,24 @@ A printing and advertising business platform designed to bring printing services
 
 <!-- =============== GITHUB STATISTICS =============== -->
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abinuma&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+<img width="49%"
+src="https://github-stats-extended.vercel.app/api?username=abinuma&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abinuma&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<img width="49%"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=abinuma&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+alt="Most Used Languages"/>
 
-<img width="60%" src="https://streak-stats.demolab.com?user=abinuma&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<img width="60%"
+src="https://streak-stats.demolab.com?user=abinuma&theme=tokyonight&hide_border=true"
+alt="GitHub Contribution Streak"/>
 
 </div>
-
----
 
 <!-- =============== CONTRIBUTION GRAPH =============== -->
 
